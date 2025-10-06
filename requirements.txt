@@ -1,0 +1,7 @@
+fastapi
+uvicorn
+websockets
+motor
+redis[hiredis]
+pydantic
+python-dotenv
