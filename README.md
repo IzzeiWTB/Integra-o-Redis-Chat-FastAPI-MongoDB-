@@ -19,7 +19,7 @@ Este projeto foi desenvolvido como solução para a "Atividade 2", evoluindo de 
 - **Arquitetura Escalável:** O uso de Redis Pub/Sub permite que a aplicação seja escalada horizontalmente (múltiplas instâncias do servidor).
 - **Ambiente Containerizado:** Todos os serviços (API, MongoDB, Redis) são gerenciados pelo Docker Compose.
 
-## 🏛️ Arquitetura
+##  Arquitetura
 
 O fluxo de uma mensagem no sistema segue os seguintes passos:
 
@@ -33,11 +33,11 @@ O fluxo de uma mensagem no sistema segue os seguintes passos:
 
 ##  Tecnologias Utilizadas
 
-- **Backend:** 🐍 Python 3.10+, FastAPI
-- **Banco de Dados:** 🍃 MongoDB (para persistência)
+- **Backend:** Python 3.10+, FastAPI
+- **Banco de Dados:** MongoDB (para persistência)
 - **Cache & Message Broker:** redis Redis
 - **Comunicação em Tempo Real:** WebSockets
-- **Containerização:** 🐳 Docker & Docker Compose
+- **Containerização:** Docker & Docker Compose
 
 ##  Como Executar o Projeto
 
@@ -61,7 +61,7 @@ O fluxo de uma mensagem no sistema segue os seguintes passos:
     ```
     Este comando irá baixar as imagens necessárias, construir a imagem da sua API e iniciar todos os serviços. O servidor FastAPI estará disponível em `http://localhost:8000`.
 
-## 🧪 Como Testar
+##  Como Testar
 
 Para testar o chat, você precisará de um cliente WebSocket. Recomendamos usar uma extensão para navegador ou uma ferramenta como o Postman.
 
@@ -76,7 +76,7 @@ Para testar o chat, você precisará de um cliente WebSocket. Recomendamos usar 
 
 3.  Envie mensagens de um cliente e veja-as aparecer em tempo real no outro. Se você desconectar e reconectar, o histórico recente será carregado a partir do cache do Redis.
 
-## 📋 Endpoints da API
+##  Endpoints da API
 
 | Método | Rota                      | Descrição                                                              |
 | :----- | :------------------------ | :--------------------------------------------------------------------- |
